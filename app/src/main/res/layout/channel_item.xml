@@ -14,14 +14,29 @@
         android:src="@drawable/tv_placeholder"
         android:contentDescription="صورة القناة" />
 
-    <TextView
-        android:id="@+id/channelName"
+    <LinearLayout
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_weight="1"
-        android:text="اسم القناة"
-        android:textColor="#FFFFFF"
-        android:textSize="16sp"
-        android:padding="12dp" />
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/channelName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="اسم القناة"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/channelCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="عام"
+            android:textColor="#AAAAAA"
+            android:textSize="12sp" />
+
+    </LinearLayout>
 
 </LinearLayout>
