@@ -21,7 +21,7 @@
         android:layout_height="wrap_content"
         android:hint="بحث عن قناة"
         android:textColor="#FFFFFF"
-        android:hintTextColor="#AAAAAA" />
+        android:textColorHint="#AAAAAA" />
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/channelList"
