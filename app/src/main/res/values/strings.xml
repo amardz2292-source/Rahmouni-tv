@@ -1,9 +1,10 @@
 
 <resources>
-    <string name="app_name">Rahmouni TV</string>
-    <string name="welcome_message">مرحبا بك في Rahmouni TV</string>
-    <string name="channels">القنوات</string>
-    <string name="settings">الإعدادات</string>
-    <string name="search">بحث</string>
-    <string name="live_tv">البث المباشر</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#E91E63</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+    </style>
 </resources>
