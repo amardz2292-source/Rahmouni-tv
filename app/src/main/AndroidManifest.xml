@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
@@ -9,6 +10,10 @@
         android:label="Rahmouni TV"
         android:theme="@style/AppTheme"
         android:usesCleartextTraffic="true">
+
+        <activity
+            android:name=".PlayerActivity"
+            android:exported="false" />
 
         <activity
             android:name=".MainActivity"
