@@ -1,6 +1,6 @@
 
 package com.rahmouni.tv
-
+import androidx.appcompat.app.AlertDialog
 import android.os.Bundle
 import android.graphics.Color
 import android.view.Gravity
