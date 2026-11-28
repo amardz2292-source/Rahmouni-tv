@@ -173,11 +173,21 @@ class MainActivity : AppCompatActivity() {
         loadSavedSubscription()
     }
 
-    private fun showSettings() {
-        val layout = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            setPadding(24, 10, 24, 10)
-        }
+    
+private fun updateEmptyMessage() {
+    if (!::emptyText.isInitialized) return
+
+    if (channels.isEmpty()) {
+        emptyText.text = "أضف اشتراكك لعرض القنوات"
+        emptyText.visibility = View.VISIBLE
+    } else if (filteredChannels.isEmpty()) {
+        emptyText.text = "لا توجد قناة بهذا الاسم"
+        emptyText.visibility = View.VISIBLE
+    } else {
+        emptyText.visibility = View.GONE
+    }
+}
+
 
         val serverInput = EditText(this).apply {
             hint = "رابط السيرفر (http://example.com)"
