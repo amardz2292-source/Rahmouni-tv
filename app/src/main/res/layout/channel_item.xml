@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
@@ -5,13 +6,15 @@
     android:orientation="horizontal"
     android:gravity="center_vertical"
     android:padding="10dp"
-    android:background="#151515">
+    android:layout_margin="4dp"
+    android:background="#1B2630">
 
     <ImageView
         android:id="@+id/channelImage"
-        android:layout_width="60dp"
-        android:layout_height="60dp"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
         android:src="@drawable/tv_placeholder"
+        android:scaleType="fitCenter"
         android:contentDescription="صورة القناة" />
 
     <LinearLayout
@@ -19,7 +22,7 @@
         android:layout_height="wrap_content"
         android:layout_weight="1"
         android:orientation="vertical"
-        android:padding="10dp">
+        android:paddingStart="12dp">
 
         <TextView
             android:id="@+id/channelName"
@@ -27,15 +30,18 @@
             android:layout_height="wrap_content"
             android:text="اسم القناة"
             android:textColor="#FFFFFF"
-            android:textSize="16sp" />
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:maxLines="1" />
 
         <TextView
             android:id="@+id/channelCategory"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="عام"
-            android:textColor="#AAAAAA"
-            android:textSize="12sp" />
+            android:textColor="#00E676"
+            android:textSize="12sp"
+            android:paddingTop="4dp" />
 
     </LinearLayout>
 
