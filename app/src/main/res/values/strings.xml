@@ -1,0 +1,10 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rahmouni TV</string>
+    <string name="welcome_message">مرحبا بك في Rahmouni TV</string>
+    <string name="channels">القنوات</string>
+    <string name="settings">الإعدادات</string>
+    <string name="search">بحث</string>
+    <string name="live_tv">البث المباشر</string>
+</resources>
